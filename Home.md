@@ -15,7 +15,7 @@ Welcome to the gateway2dwest wiki!
 ## Past Goals
 ### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
 * Get something moving when you press buttons
-  * DONE
+  * Done
 * Determine some possible ways to go that we can decide on next time (Add an "Issue" on the right-hand panel to suggest ideas to be voted on by the community at the next event).
   * Decided on a "Spelunky-style random dungeons as a top down action adventure (Gauntlet/Binding of Isaac)"
   * Decided that the 2D and 3D Project would head toward the same basic design theme for now
