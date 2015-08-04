@@ -24,6 +24,7 @@ Welcome to the gateway2dwest wiki!
   * Decided on some sort of couch-based multiplayer
 * Demonstrate how people can fork the project at the next event
   * Done
+
 ### 7/13/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616125/)
 * Kick off project
 * Establish genre
