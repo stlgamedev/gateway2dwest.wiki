@@ -4,7 +4,7 @@ Welcome to the gateway2dwest wiki!
 * Check for any upcoming goals below where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
 
 ## Upcoming Goals
-### 8/19/2015(tentative)
+### 8/19/2015 (tentative)
 * Add support for n number of local players
 * Add Player Stats (Health, etc)
 * Add a Simple Hud for Stats
