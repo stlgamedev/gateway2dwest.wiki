@@ -4,12 +4,26 @@ Welcome to the gateway2dwest wiki!
 * Check for any upcoming goals below where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
 
 ## Upcoming Goals
-### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
-* Get something moving when you press buttons
-* Determine some possible ways to go that we can decide on next time (Add an "Issue" on the right-hand panel to suggest ideas to be voted on by the community at the next event).
-* Demonstrate how people can fork the project at the next event
+### 8/19/2015(tentative)
+* Add support for n number of local players
+* Add Player Stats (Health, etc)
+* Add a Simple Hud for Stats
+* Add something to interact with that can damage you
+* Experiment with TileMaster - Available for free on Unity Asset Store by Randy from the community
+* Possibly: Discuss communication tools and feature tracking alternatives
 
 ## Past Goals
+### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
+* Get something moving when you press buttons
+** DONE
+* Determine some possible ways to go that we can decide on next time (Add an "Issue" on the right-hand panel to suggest ideas to be voted on by the community at the next event).
+** Decided on a "Spelunky-style random dungeons as a top down action adventure (Gauntlet/Binding of Isaac)"
+** Decided that the 2D and 3D Project would head toward the same basic design theme for now
+** Decided that the 3D Game will be first person
+** Decided that the 2D Game will be top-down
+** Decided on some sort of couch-based multiplayer
+* Demonstrate how people can fork the project at the next event
+** Done
 ### 7/13/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616125/)
 * Kick off project
 * Establish genre
