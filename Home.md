@@ -31,4 +31,4 @@ Welcome to the gateway2dwest wiki!
 * Make technology decision
 
 ## Project Resources
-* Hipchat Public Chat Room: https://www.hipchat.com/gUNi66HSC
+* Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
