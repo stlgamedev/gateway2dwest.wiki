@@ -3,6 +3,10 @@ Welcome to the gateway2dwest wiki!
 ## How to get involved
 * Check for any upcoming goals below where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
 
+## Streamers
+Some people in the group are streaming when they are working on it. Want to watch them make progress? Click a link below if they are live.
+[![Caliber Mengsk's Livestream Status](http://streambadge.com/twitch/calibermengsk.png)](http://twitch.tv/calibermengsk)
+
 ## Upcoming Goals
 ### 8/19/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/224407768/)
 * Add support for n number of local players
