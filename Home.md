@@ -10,9 +10,9 @@ Some people in the group are streaming when they are working on it. Want to watc
 ## Upcoming Goals
 ### 8/19/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/224407768/)
 * Add support for n number of local players
-* Add Player Stats (Health, etc)
-* Add a Simple Hud for Stats
-* Add something to interact with that can damage you
+* Add Player Stats (Health, etc) - _Done_
+* Add a Simple Hud for Stats - _Done_
+* Add something to interact with that can damage you - _Done_
 * Experiment with TileMaster - Available for free on Unity Asset Store by Randy from the community
 * Possibly: Discuss communication tools and feature tracking alternatives
 
