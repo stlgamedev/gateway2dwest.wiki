@@ -12,6 +12,13 @@ Welcome to the gateway2dwest wiki!
 * Experiment with TileMaster - Available for free on Unity Asset Store by Randy from the community
 * Possibly: Discuss communication tools and feature tracking alternatives
 
+## Project Resources
+* Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
+
+* Streamers
+  * Some people in the group are streaming when they are working on it. Want to watch them make progress? Click a link below if they are live.
+[![Caliber Mengsk's Livestream Status](http://streambadge.com/twitch/calibermengsk.png)](http://twitch.tv/calibermengsk)
+
 ## Past Goals
 ### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
 * Get something moving when you press buttons
@@ -29,10 +36,3 @@ Welcome to the gateway2dwest wiki!
 * Kick off project
 * Establish genre
 * Make technology decision
-
-## Project Resources
-* Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
-
-* Streamers
-  * Some people in the group are streaming when they are working on it. Want to watch them make progress? Click a link below if they are live.
-[![Caliber Mengsk's Livestream Status](http://streambadge.com/twitch/calibermengsk.png)](http://twitch.tv/calibermengsk)
