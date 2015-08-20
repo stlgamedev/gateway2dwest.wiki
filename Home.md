@@ -1,11 +1,10 @@
 Welcome to the gateway2dwest wiki!
 
 ## How to get involved
-* Check for any upcoming goals below where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
+* Check [Trello](https://trello.com/b/nEWlWeL6/gateway-2d-west) for any upcoming goals where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
 
-## Upcoming Goals
-### TBD
-* Upcoming goals will now be listed and managed on [Trello](https://trello.com/b/nEWlWeL6/gateway-2d-west)
+## Next Progress Report
+### TBD (likely October 7th or October 12th)
 
 ## Project Resources
 * Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
