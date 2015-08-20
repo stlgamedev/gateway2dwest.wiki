@@ -24,6 +24,7 @@ Welcome to the gateway2dwest wiki!
 * Add something to interact with that can damage you - _Done_
 * Experiment with TileMaster - Available for free on Unity Asset Store by Randy from the community
 * Possibly: Discuss communication tools and feature tracking alternatives
+
 ### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
 * Get something moving when you press buttons
   * Done
