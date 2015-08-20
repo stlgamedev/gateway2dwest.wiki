@@ -4,6 +4,19 @@ Welcome to the gateway2dwest wiki!
 * Check for any upcoming goals below where you think you might be able to contribute or provide feedback, or just fork the project and do your own thing!
 
 ## Upcoming Goals
+### TBD
+* Upcoming goals will now be listed and managed on [Trello](https://trello.com/b/nEWlWeL6/gateway-2d-west)
+
+## Project Resources
+* Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
+* Trello Board https://trello.com/b/nEWlWeL6/gateway-2d-west
+
+* Streamers
+  * Some people in the group are streaming when they are working on it. Want to watch them make progress? Click a link below if they are live.
+[![Caliber Mengsk's Livestream Status](http://streambadge.com/twitch/calibermengsk.png)](http://twitch.tv/calibermengsk)
+
+## Past Goals
+
 ### 8/19/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/224407768/)
 * Add support for n number of local players - _Done_
 * Add Player Stats (Health, etc) - _Done_
@@ -11,15 +24,6 @@ Welcome to the gateway2dwest wiki!
 * Add something to interact with that can damage you - _Done_
 * Experiment with TileMaster - Available for free on Unity Asset Store by Randy from the community
 * Possibly: Discuss communication tools and feature tracking alternatives
-
-## Project Resources
-* Project Public Google Group https://groups.google.com/forum/#!forum/gateway2dwest
-
-* Streamers
-  * Some people in the group are streaming when they are working on it. Want to watch them make progress? Click a link below if they are live.
-[![Caliber Mengsk's Livestream Status](http://streambadge.com/twitch/calibermengsk.png)](http://twitch.tv/calibermengsk)
-
-## Past Goals
 ### 8/3/2015 (http://www.meetup.com/St-Louis-Game-Developers/events/223616576/)
 * Get something moving when you press buttons
   * Done
